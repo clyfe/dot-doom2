@@ -128,11 +128,6 @@
 ;; Git blame line
 (global-blamer-mode +1)
 
-;; LSP
-(setopt lsp-headerline-breadcrumb-enable t
-        lsp-enable-indentation nil
-        lsp-lens-enable nil)
-
 ;; Modeline
 (after! doom-modeline
   (setopt doom-modeline-buffer-file-name-style 'buffer-name
