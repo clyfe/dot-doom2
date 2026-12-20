@@ -121,9 +121,8 @@
 ;; (setopt hungry-delete-join-reluctantly t)
 ;; (global-hungry-delete-mode)
 
-;; Fiddle & tftpl
+;; Fiddle
 (add-to-list 'auto-mode-alist '("\\.fiddle\\'" . clojure-ts-mode))
-(add-to-list 'auto-mode-alist '("\\.tftpl\\'" . yaml-ts-mode))
 
 ;; Git blame line
 (global-blamer-mode +1)
